@@ -1,6 +1,6 @@
 # Hi, I'm Matthieu (Matt) Vander Elst 👋
 
-Multilingual B2B SaaS professional based in Atlanta, GA. I work at the intersection of customer success, operations, and AI-augmented workflows. I am not a developer — but I build things that work.
+Multilingual B2B SaaS professional based in Atlanta, GA. I work at the intersection of customer success, operations, and AI-augmented workflows. I am not a developer but I build things that work.
 
 **Currently:** Country Manager at Hustle Up (CrossFit gym management SaaS) covering North America, Europe, and LATAM.
 **Looking for:** CSM and Implementation Manager roles at technical SaaS companies.
@@ -18,24 +18,24 @@ Most of my work lives at the edge of three things: understanding a complex syste
 ### Gym Business Audit System
 A complete B2B consulting product for CrossFit and boutique fitness gym owners. Built from scratch and deployed at Wodapalooza.
 
-- Mobile-first interactive lead capture quiz with real-time revenue gap calculation and hidden admin panel
-- 100-point video call diagnostic across 4 revenue pillars (Retention, Revenue, Acquisition, Systems)
-- Pre-call intake system, KPI reference framework, and score-based prescription reports
-- Pitch decks for Mayhem+ partnership and client-facing +30% MRR framework
-- Same-day follow-up messaging system segmented by score tier
+> Mobile-first interactive lead capture quiz with real-time revenue gap calculation and hidden admin panel
+> 100-point video call diagnostic across 4 revenue pillars (Retention, Revenue, Acquisition, Systems)
+> Pre-call intake system, KPI reference framework, and score-based prescription reports
+> Pitch decks for partnerships and client-facing +30% MRR framework
+> Same-day follow-up messaging system segmented by score tier
 
 [View project](gym-audit/)
 
 ---
 
 ### Retirement Planning Guide
-An interactive financial education tool built for a family member approaching retirement at 62. Designed for self-service use — adjustable sliders let the user model their own numbers privately without sharing them with anyone.
+An interactive financial education tool built for a family member approaching retirement at 62. Designed for self-service use, adjustable sliders let the user model their own numbers privately without sharing them with anyone.
 
-- 5-risk framework mapped to the user's specific situation
-- 3-bucket withdrawal strategy with sequencing logic
-- Interactive income builder across multiple pension sources and Social Security timing
-- Roth conversion strategy and RMD explanation in plain language
-- 3-year cash reserve calculator
+> 5-risk framework mapped to the user's specific situation
+> 3-bucket withdrawal strategy with sequencing logic
+> Interactive income builder across multiple pension sources and Social Security timing
+> Roth conversion strategy and RMD explanation in plain language
+> 3-year cash reserve calculator
 
 Also includes a personal FIRE plan targeting retirement at 50 with a $2M portfolio, Roth IRA compound growth projection, and a savings rate timeline model.
 
@@ -60,7 +60,7 @@ Also includes a personal FIRE plan targeting retirement at 50 with a $2M portfol
 
 I coach CrossFit at CrossFit Terminus in Atlanta. I competed at the CrossFit Games level and run Unbroken Dynamics LLC. I spent 6 years working at the European Parliament in Brussels before moving into fitness business operations and eventually SaaS.
 
-The combination of those things — policy work, operations, coaching, and technology — is what makes me good at working with customers: I understand complexity, I translate it, and I stay calm when things go sideways.
+The combination of those things — policy work, operations, coaching, and technology is what makes me good at working with customers: I understand complexity, I translate it, and I stay calm when things go sideways.
 
 ---
 
