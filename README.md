@@ -24,8 +24,8 @@ A complete B2B consulting product for CrossFit and boutique fitness gym owners. 
 > Pitch decks for partnerships and client-facing +30% MRR framework
 > Same-day follow-up messaging system segmented by score tier
 
-[View project](gym-audit/)
-
+[[View project](gym-audit/)
+](https://matthieuvanderelst.github.io/portfolio/gym-audit/GymQuickAudit.html)
 ---
 
 ### Retirement Planning Guide
@@ -39,8 +39,9 @@ An interactive financial education tool built for a family member approaching re
 
 Also includes a personal FIRE plan targeting retirement at 50 with a $2M portfolio, Roth IRA compound growth projection, and a savings rate timeline model.
 
-[View project](retirement-planning-guide/)
-
+[[View project](retirement-planning-guide/)
+](https://github.com/matthieuvanderelst/portfolio/tree/main/retirement-planning-guide
+)
 ---
 
 ## Skills and tools
