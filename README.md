@@ -40,7 +40,7 @@ An interactive financial education tool built for a family member approaching re
 Also includes a personal FIRE plan targeting retirement at 50 with a $2M portfolio, Roth IRA compound growth projection, and a savings rate timeline model.
 
 [(retirement-planning-guide/)
-](https://github.com/matthieuvanderelst/portfolio/tree/main/retirement-planning-guide
+](https://matthieuvanderelst.github.io/portfolio/retirement-planning-guide/index.html
 )
 ---
 
