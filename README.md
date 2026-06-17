@@ -6,11 +6,19 @@ I'm at the intersection of customer success, operations and AI-augmented workflo
 
 ![Open to work](https://img.shields.io/badge/Open_to-CSM_%26_Implementation_Manager-378ADD?style=flat-square)
 
+<br>
+
 ![French](https://img.shields.io/badge/French-native-4F46E5?style=flat-square) ![English](https://img.shields.io/badge/English-fluent-4F46E5?style=flat-square) ![Spanish](https://img.shields.io/badge/Spanish-professional-4F46E5?style=flat-square)
+
+<br>
 
 ![Google AI](https://img.shields.io/badge/Google_AI_Professional-certified-0F6E56?style=flat-square&logo=google) ![Google PM](https://img.shields.io/badge/Google_Project_Management-certified-0F6E56?style=flat-square&logo=google) ![AI CS](https://img.shields.io/badge/AI--Powered_CS-in_progress-E29A1A?style=flat-square)
 
+<br>
+
 ![Claude](https://img.shields.io/badge/Claude-AI-D85A30?style=flat-square) ![Obsidian](https://img.shields.io/badge/Obsidian-MCP-7F77DD?style=flat-square&logo=obsidian&logoColor=white) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-tools-378ADD?style=flat-square&logo=google) ![HTML](https://img.shields.io/badge/HTML-vibe_coding-E24B4A?style=flat-square&logo=html5&logoColor=white)
+
+<br>
 
 ![CS](https://img.shields.io/badge/Customer_Success-B2B_SaaS-1D9E75?style=flat-square) ![Implementation](https://img.shields.io/badge/Implementation-onboarding-1D9E75?style=flat-square) ![AM](https://img.shields.io/badge/Account_Management-LATAM_EU_NA-1D9E75?style=flat-square)
 
